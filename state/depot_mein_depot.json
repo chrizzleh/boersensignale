@@ -9,7 +9,7 @@
    "buy_date": "2026-07-02",
    "buy_price_eur": 142.46,
    "year_start_price_eur": 185.9199981689453,
-   "last_price_eur": 183.1199951171875,
+   "last_price_eur": 187.1999969482422,
    "buy_rsl": null,
    "fees_eur": 0.0,
    "initial": true
@@ -21,7 +21,7 @@
    "buy_date": "2026-09-25",
    "buy_price_eur": 151.9065957341115,
    "year_start_price_eur": 151.9065957341115,
-   "last_price_eur": 163.66000832541886,
+   "last_price_eur": 172.0119419804784,
    "buy_rsl": 1.316229585361321,
    "fees_eur": 0.0
   }
@@ -99,6 +99,12 @@
   {
    "date": "2026-12-11",
    "value": 25340.82,
+   "cash": 19495.96,
+   "quota": 0.5
+  },
+  {
+   "date": "2026-12-18",
+   "value": 25607.51,
    "cash": 19495.96,
    "quota": 0.5
   }
