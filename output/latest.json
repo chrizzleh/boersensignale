@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-25",
- "generated": "2026-12-26T12:29+01:00",
+ "asof": "2027-01-01",
+ "generated": "2027-01-02T13:00+01:00",
  "system1": {
   "value": "Verkauf",
   "since": "2026-11-06",
@@ -29,10 +29,10 @@
    "previous_since": "2026-03-27"
   },
   "Marktbreite": {
-   "value": "Kauf",
-   "since": "2026-12-25",
-   "previous": "Verkauf",
-   "previous_since": "2026-11-20"
+   "value": "Verkauf",
+   "since": "2027-01-01",
+   "previous": "Kauf",
+   "previous_since": "2026-12-25"
   },
   "Leitindizes-Trend": {
    "value": "Verkauf",
@@ -126,204 +126,206 @@
   }
  },
  "details": {
-  "breadth": 0.5555555555555556,
+  "breadth": 0.5,
   "trend_share": 0.5,
-  "new_highs_4w": 581,
-  "new_lows_4w": 69,
-  "yield_curve": 0.721072580658176,
+  "new_highs_4w": 470,
+  "new_lows_4w": 67,
+  "yield_curve": 0.7150780431575009,
   "index_trend_dist": {
-   "Nasdaq Composite": -0.10201312502709214,
-   "Dow Jones Utility": -0.09910291716556008,
-   "DAX": -0.06213115261658764
+   "Nasdaq Composite": -0.07656989516289736,
+   "Dow Jones Utility": -0.07593242823955992,
+   "DAX": -0.0670407068231974
   },
-  "vix": 14.819999694824219,
-  "brent": 90.80000305175781,
-  "eurusd": 1.067463755607605
+  "vix": 17.690000534057617,
+  "brent": 90.33000183105469,
+  "eurusd": 1.059714913368225
  },
  "indices": [
   {
    "name": "DAX",
-   "last": 26305.619140625,
-   "w1": 0.03301559845863089,
-   "w4": 0.03397550191291754,
-   "w52": 0.0807540552318946,
-   "ytd": 0.0807540552318946
+   "last": 26585.060546875,
+   "w1": 0.010622878889721576,
+   "w4": 0.025774914409176564,
+   "w52": 0.08336494445860287,
+   "ytd": 0.010622878889721576
   },
   {
    "name": "MDAX",
-   "last": 31218.58984375,
-   "w1": 0.03313528240371677,
-   "w4": 0.05093282930729015,
-   "w52": 0.030221998381826376,
-   "ytd": 0.030221998381826376
+   "last": 31511.05078125,
+   "w1": 0.009368166178029602,
+   "w4": 0.031625813827685256,
+   "w52": 0.01715025829317507,
+   "ytd": 0.009368166178029602
   },
   {
    "name": "Euro Stoxx 50",
-   "last": 6257.18994140625,
-   "w1": 0.022318126380538095,
-   "w4": 0.027588146341956277,
-   "w52": 0.0883432665011965,
-   "ytd": 0.0883432665011965
+   "last": 6300.81005859375,
+   "w1": 0.009502532819634757,
+   "w4": 0.016007317360843265,
+   "w52": 0.0870549815305115,
+   "ytd": 0.009502532819634757
   },
   {
    "name": "SMI",
-   "last": 15090.83984375,
-   "w1": 0.018940814602992795,
-   "w4": 0.014171407675048764,
-   "w52": 0.13955055323031895,
-   "ytd": 0.13955055323031895
+   "last": 15105.5302734375,
+   "w1": 0.0009734666751224363,
+   "w4": -0.004605450708929371,
+   "w52": 0.1385379695125093,
+   "ytd": 0.0009734666751224363
   },
   {
    "name": "ATX",
-   "last": 6340.9501953125,
-   "w1": 0.023437064086685,
-   "w4": 0.01846947861799042,
-   "w52": 0.208442246930707,
-   "ytd": 0.208442246930707
+   "last": 6441.31982421875,
+   "w1": 0.015828799440886332,
+   "w4": 0.024699058580062827,
+   "w52": 0.20359131577871725,
+   "ytd": 0.015828799440886332
   },
   {
    "name": "S&P 500",
-   "last": 7430.93017578125,
-   "w1": 0.017750203903879935,
-   "w4": 0.018285730726665284,
-   "w52": 0.07229358964304922,
-   "ytd": 0.07229358964304922
+   "last": 7265.60986328125,
+   "w1": -0.02224759331460402,
+   "w4": -0.004311314225483365,
+   "w52": 0.05936304098198608,
+   "ytd": -0.02224759331460402
   },
   {
    "name": "Nasdaq Comp.",
-   "last": 25187.150390625,
-   "w1": 0.012012558044779631,
-   "w4": 0.04383225473486818,
-   "w52": 0.06756427971069079,
-   "ytd": 0.06756427971069079
+   "last": 24493.169921875,
+   "w1": -0.027552956884249524,
+   "w4": 0.01266769011447444,
+   "w52": 0.054121149974829086,
+   "ytd": -0.027552956884249524
   },
   {
    "name": "Dow Jones Utility",
-   "last": 1121.4599609375,
-   "w1": 0.025522299723989672,
-   "w4": 0.005432971481797111,
-   "w52": 0.04818155275769187,
-   "ytd": 0.04818155275769187
+   "last": 1093.3399658203125,
+   "w1": -0.0250744530314575,
+   "w4": -0.033989884151794714,
+   "w52": 0.014437024346784844,
+   "ytd": -0.0250744530314575
   },
   {
    "name": "Nikkei 225",
-   "last": 60245.0390625,
-   "w1": -0.003923665232407059,
-   "w4": 0.026126736555129204,
-   "w52": 0.18708522871591193,
-   "ytd": 0.18708522871591193
+   "last": 61060.4609375,
+   "w1": 0.013535087497479337,
+   "w4": 0.018612653022631376,
+   "w52": 0.21297360181151292,
+   "ytd": 0.013535087497479337
   },
   {
    "name": "Hang Seng",
-   "last": 22697.41015625,
-   "w1": 0.031389140351811395,
-   "w4": 0.00011635390244268962,
-   "w52": -0.12090042341148077,
-   "ytd": -0.12090042341148077
+   "last": 22773.48046875,
+   "w1": 0.0033514974605617365,
+   "w4": 0.02249233351427149,
+   "w52": -0.13535296997908164,
+   "ytd": 0.0033514974605617365
   },
   {
    "name": "FTSE 100",
-   "last": 10938.0,
-   "w1": 0.023697233447595334,
-   "w4": 0.02235766625034885,
-   "w52": 0.10812807435832661,
-   "ytd": 0.10812807435832661
+   "last": 10960.2998046875,
+   "w1": 0.0020387460858932727,
+   "w4": -0.0014576861314563594,
+   "w52": 0.10141594747596794,
+   "ytd": 0.0020387460858932727
   },
   {
    "name": "Gold (USD)",
-   "last": 3646.699951171875,
-   "w1": -0.008483088719188014,
-   "w4": 0.0019507235204760942,
-   "w52": -0.19900283464161572,
-   "ytd": -0.19900283464161572
+   "last": 3596.699951171875,
+   "w1": -0.013711026591023079,
+   "w4": -0.0493220456342206,
+   "w52": -0.1692766375539203,
+   "ytd": -0.013711026591023079
   },
   {
    "name": "Brent (USD)",
-   "last": 90.80000305175781,
-   "w1": 0.008664812683610412,
-   "w4": -0.04861692446515897,
-   "w52": 0.4973615429695708,
-   "ytd": 0.4973615429695708
+   "last": 90.33000183105469,
+   "w1": -0.005176224723640321,
+   "w4": -0.01418744364651603,
+   "w52": 0.4869136103877314,
+   "ytd": -0.005176224723640321
   },
   {
    "name": "EUR/USD",
-   "last": 1.067463755607605,
-   "w1": -0.0052198950355284435,
-   "w4": -0.0271134897637898,
-   "w52": -0.09424626856613405,
-   "ytd": -0.09424626856613405
+   "last": 1.059714913368225,
+   "w1": -0.007259115074093714,
+   "w4": -0.019975686623574962,
+   "w52": -0.09815079751397127,
+   "ytd": -0.007259115074093714
   }
  ],
  "depots": {
   "konservativ": {
-   "cash": 10301.206649348715,
-   "invested": 10067.224399502289,
-   "total": 20368.431048851002,
-   "ytd": -0.18526275804595993,
+   "cash": 12642.600158184234,
+   "invested": 12357.399841815766,
+   "total": 25000.0,
+   "ytd": 0.0,
    "positions": [
     {
      "ticker": "WKL.AS",
      "name": "Wolters Kluwer",
-     "shares": 35,
+     "shares": 42.955259572860264,
      "buy_date": "2026-10-23",
      "buy_price_eur": 88.18000030517578,
-     "year_start_price_eur": 88.18000030517578,
-     "last_price_eur": 97.87999725341797,
+     "year_start_price_eur": 97.80000305175781,
+     "last_price_eur": 97.80000305175781,
      "buy_rsl": 1.3446313043328875,
      "fees_eur": 0.0,
-     "rsl": 1.2923199252687183,
-     "pct": 0.9840255591054313,
-     "gain_total": 0.11000223309902668,
-     "gain_ytd": 0.11000223309902668,
-     "value": 3425.799903869629,
-     "pnl_eur": 339.49989318847656,
-     "status": "Halten"
-    },
-    {
-     "ticker": "ALLE",
-     "name": "Allegion",
-     "shares": 19,
-     "buy_date": "2026-10-30",
-     "buy_price_eur": 166.72024366321185,
-     "year_start_price_eur": 166.72024366321185,
-     "last_price_eur": 171.2095549350134,
-     "buy_rsl": 1.2909144441442528,
-     "fees_eur": 0.0,
-     "rsl": 1.1705612833706414,
-     "pct": 0.8807241746538871,
-     "gain_total": 0.026927211556086128,
-     "gain_ytd": 0.026927211556086128,
-     "value": 3252.981543765254,
-     "pnl_eur": 85.29691416422926,
+     "rsl": 1.2655121474838684,
+     "pct": 0.9787007454739084,
+     "gain_total": 0.10909506365716548,
+     "gain_ytd": 0.0,
+     "value": 4201.024517314783,
+     "pnl_eur": 413.22971507105984,
      "status": "Halten"
     },
     {
      "ticker": "ROP",
      "name": "Roper Technologies",
-     "shares": 8,
+     "shares": 9.818345045225204,
      "buy_date": "2026-10-30",
      "buy_price_eur": 417.2477241587806,
-     "year_start_price_eur": 417.2477241587806,
-     "last_price_eur": 423.5553689834257,
+     "year_start_price_eur": 426.8695095681629,
+     "last_price_eur": 426.8695095681629,
      "buy_rsl": 1.293739089412813,
      "fees_eur": 0.0,
-     "rsl": 1.157443268649957,
+     "rsl": 1.1512824404362452,
      "pct": 0.8519701810436635,
-     "gain_total": 0.015117265977572458,
-     "gain_ytd": 0.015117265977572458,
-     "value": 3388.4429518674056,
-     "pnl_eur": 50.46115859716065,
+     "gain_total": 0.023060126759902433,
+     "gain_ytd": 0.0,
+     "value": 4191.152134226285,
+     "pnl_eur": 94.47000910042898,
+     "status": "Halten"
+    },
+    {
+     "ticker": "ALLE",
+     "name": "Allegion",
+     "shares": 23.31856948240986,
+     "buy_date": "2026-10-30",
+     "buy_price_eur": 166.72024366321185,
+     "year_start_price_eur": 170.04573086122747,
+     "last_price_eur": 170.04573086122747,
+     "buy_rsl": 1.2909144441442528,
+     "fees_eur": 0.0,
+     "rsl": 1.1486760256350692,
+     "pct": 0.845580404685836,
+     "gain_total": 0.019946511143142054,
+     "gain_ytd": 0.0,
+     "value": 3965.2231902746994,
+     "pnl_eur": 77.54560428979177,
      "status": "Halten"
     }
    ],
-   "yearly_perf": {},
-   "equity_share": 0.4942562524996342,
+   "yearly_perf": {
+    "2026": -0.1851987312372455
+   },
+   "equity_share": 0.49429599367263066,
    "realized_eur": -5106.826917098864,
-   "unrealized_eur": 475.2579659498665,
+   "unrealized_eur": 585.2453284612806,
    "fees_eur": 0.0,
    "start_value": 25000.0,
    "start_date": "2026-01-02",
-   "since_start": -0.18526275804595993,
+   "since_start": 0.0,
    "year_reset": true,
    "history": [
     {
@@ -637,348 +639,15 @@
      "value": 20368.43,
      "cash": 10301.21,
      "quota": 0.5
+    },
+    {
+     "date": "2027-01-01",
+     "value": 25000.0,
+     "cash": 12642.6,
+     "quota": 0.5
     }
    ],
-   "closed_this_year": [
-    {
-     "ticker": "GOOGL",
-     "name": "Alphabet Inc. (Class A)",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 267.6814050838561,
-     "buy_rsl": 1.2529371661891997,
-     "shares": 15,
-     "sell_date": "2026-02-13",
-     "sell_price_eur": 257.09,
-     "gain": -0.03956573389822471,
-     "pnl_eur": -158.87,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 56%)"
-    },
-    {
-     "ticker": "BBVA.MC",
-     "name": "BBVA",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 19.7326717376709,
-     "buy_rsl": 1.241313391890086,
-     "shares": 211,
-     "sell_date": "2026-02-13",
-     "sell_price_eur": 18.508,
-     "gain": -0.06207062072650571,
-     "pnl_eur": -258.44,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 52%)"
-    },
-    {
-     "ticker": "STAN.L",
-     "name": "Standard Chartered",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 21.137273157691524,
-     "buy_rsl": 1.2361842719812322,
-     "shares": 197,
-     "sell_date": "2026-02-13",
-     "sell_price_eur": 19.712,
-     "gain": -0.06740627230674101,
-     "pnl_eur": -280.68,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 55%)"
-    },
-    {
-     "ticker": "GLE.PA",
-     "name": "Société Générale",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 69.10163879394531,
-     "buy_rsl": 1.2361211004745245,
-     "shares": 60,
-     "sell_date": "2026-02-13",
-     "sell_price_eur": 65.769,
-     "gain": -0.048230651773322974,
-     "pnl_eur": -199.97,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 62%)"
-    },
-    {
-     "ticker": "BARC.L",
-     "name": "Barclays",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 5.497289378521181,
-     "buy_rsl": 1.2238803625127022,
-     "shares": 757,
-     "sell_date": "2026-02-13",
-     "sell_price_eur": 5.209,
-     "gain": -0.05251762172509111,
-     "pnl_eur": -218.55,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 58%)"
-    },
-    {
-     "ticker": "8411.T",
-     "name": "Mizuho FG",
-     "buy_date": "2026-02-13",
-     "buy_price_eur": 41.86810752965891,
-     "buy_rsl": 1.3757031376836624,
-     "shares": 100,
-     "sell_date": "2026-03-13",
-     "sell_price_eur": 33.071,
-     "gain": -0.21010418666896014,
-     "pnl_eur": -879.67,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 63%)"
-    },
-    {
-     "ticker": "MT.AS",
-     "name": "ArcelorMittal",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 39.55904006958008,
-     "buy_rsl": 1.2413131490310778,
-     "shares": 105,
-     "sell_date": "2026-03-20",
-     "sell_price_eur": 41.806,
-     "gain": 0.05680845001019752,
-     "pnl_eur": 235.97,
-     "reason": "Aktienquote auf 50% gesenkt"
-    },
-    {
-     "ticker": "VTRS",
-     "name": "Viatris",
-     "buy_date": "2026-02-13",
-     "buy_price_eur": 12.981315645867804,
-     "buy_rsl": 1.3793909621847502,
-     "shares": 323,
-     "sell_date": "2026-03-20",
-     "sell_price_eur": 11.234,
-     "gain": -0.1346028888018994,
-     "pnl_eur": -564.39,
-     "reason": "Aktienquote auf 50% gesenkt"
-    },
-    {
-     "ticker": "CAT",
-     "name": "Caterpillar Inc.",
-     "buy_date": "2026-02-13",
-     "buy_price_eur": 649.8726206378338,
-     "buy_rsl": 1.3845007393598658,
-     "shares": 6,
-     "sell_date": "2026-03-20",
-     "sell_price_eur": 585.899,
-     "gain": -0.09844038702409019,
-     "pnl_eur": -383.84,
-     "reason": "Aktienquote auf 50% gesenkt"
-    },
-    {
-     "ticker": "FDX",
-     "name": "FedEx",
-     "buy_date": "2026-02-13",
-     "buy_price_eur": 251.45197824382277,
-     "buy_rsl": 1.3660084620549755,
-     "shares": 16,
-     "sell_date": "2026-03-27",
-     "sell_price_eur": 238.451,
-     "gain": -0.05170411482649573,
-     "pnl_eur": -208.02,
-     "reason": "Beide Systeme auf Verkauf"
-    },
-    {
-     "ticker": "8058.T",
-     "name": "Mitsubishi Corp",
-     "buy_date": "2026-02-13",
-     "buy_price_eur": 27.621241932478267,
-     "buy_rsl": 1.3444541877974987,
-     "shares": 124,
-     "sell_date": "2026-03-27",
-     "sell_price_eur": 30.979,
-     "gain": 0.12154954944189811,
-     "pnl_eur": 416.31,
-     "reason": "Beide Systeme auf Verkauf"
-    },
-    {
-     "ticker": "0883.HK",
-     "name": "CNOOC Limited",
-     "buy_date": "2026-03-13",
-     "buy_price_eur": 3.1119962583086997,
-     "buy_rsl": 1.3729961466662814,
-     "shares": 1063,
-     "sell_date": "2026-03-27",
-     "sell_price_eur": 3.036,
-     "gain": -0.024454176711526276,
-     "pnl_eur": -80.9,
-     "reason": "Beide Systeme auf Verkauf"
-    },
-    {
-     "ticker": "ADI",
-     "name": "Analog Devices",
-     "buy_date": "2026-04-24",
-     "buy_price_eur": 340.0138951055636,
-     "buy_rsl": 1.3386626495104206,
-     "shares": 10,
-     "sell_date": "2026-07-03",
-     "sell_price_eur": 330.475,
-     "gain": -0.02805360035764015,
-     "pnl_eur": -95.39,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 62%)"
-    },
-    {
-     "ticker": "STLD",
-     "name": "Steel Dynamics",
-     "buy_date": "2026-06-12",
-     "buy_price_eur": 243.7123500995303,
-     "buy_rsl": 1.4275059783288855,
-     "shares": 15,
-     "sell_date": "2026-07-03",
-     "sell_price_eur": 193.699,
-     "gain": -0.2052164311993725,
-     "pnl_eur": -750.21,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 62%)"
-    },
-    {
-     "ticker": "PWR",
-     "name": "Quanta Services",
-     "buy_date": "2026-05-15",
-     "buy_price_eur": 660.1501245749965,
-     "buy_rsl": 1.454157960724481,
-     "shares": 5,
-     "sell_date": "2026-07-17",
-     "sell_price_eur": 549.191,
-     "gain": -0.16808212427656966,
-     "pnl_eur": -554.8,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 49%)"
-    },
-    {
-     "ticker": "CAT",
-     "name": "Caterpillar Inc.",
-     "buy_date": "2026-05-01",
-     "buy_price_eur": 757.110299066397,
-     "buy_rsl": 1.3255223448601063,
-     "shares": 4,
-     "sell_date": "2026-07-31",
-     "sell_price_eur": 707.084,
-     "gain": -0.06607538983914651,
-     "pnl_eur": -200.11,
-     "reason": "RSL 1.00 unter 1.00"
-    },
-    {
-     "ticker": "FFIV",
-     "name": "F5, Inc.",
-     "buy_date": "2026-06-05",
-     "buy_price_eur": 338.72547712874007,
-     "buy_rsl": 1.3335681120490261,
-     "shares": 10,
-     "sell_date": "2026-08-21",
-     "sell_price_eur": 329.086,
-     "gain": -0.02845932676558771,
-     "pnl_eur": -96.4,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 65%)"
-    },
-    {
-     "ticker": "WST",
-     "name": "West Pharmaceutical Services",
-     "buy_date": "2026-07-03",
-     "buy_price_eur": 321.23540266128896,
-     "buy_rsl": 1.3336320539187578,
-     "shares": 11,
-     "sell_date": "2026-08-28",
-     "sell_price_eur": 289.516,
-     "gain": -0.09874343635371208,
-     "pnl_eur": -348.92,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 67%)"
-    },
-    {
-     "ticker": "NUE",
-     "name": "Nucor",
-     "buy_date": "2026-06-05",
-     "buy_price_eur": 218.5261562100545,
-     "buy_rsl": 1.3625021958637387,
-     "shares": 16,
-     "sell_date": "2026-10-02",
-     "sell_price_eur": 213.538,
-     "gain": -0.02282433153862573,
-     "pnl_eur": -79.8,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 68%)"
-    },
-    {
-     "ticker": "6752.T",
-     "name": "Panasonic",
-     "buy_date": "2026-07-03",
-     "buy_price_eur": 24.5223776348186,
-     "buy_rsl": 1.520872392480966,
-     "shares": 145,
-     "sell_date": "2026-10-16",
-     "sell_price_eur": 22.283,
-     "gain": -0.09131809260730361,
-     "pnl_eur": -324.7,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 49%)"
-    },
-    {
-     "ticker": "CCC.L",
-     "name": "Computacenter",
-     "buy_date": "2026-08-28",
-     "buy_price_eur": 66.15485268664597,
-     "buy_rsl": 1.4073948493664035,
-     "shares": 49,
-     "sell_date": "2026-10-23",
-     "sell_price_eur": 54.832,
-     "gain": -0.1711544275727318,
-     "pnl_eur": -554.81,
-     "reason": "RSL 1.00 unter 1.00"
-    },
-    {
-     "ticker": "O39.SI",
-     "name": "OCBC",
-     "buy_date": "2026-07-31",
-     "buy_price_eur": 19.429507329341504,
-     "buy_rsl": 1.268059817466986,
-     "shares": 178,
-     "sell_date": "2026-10-30",
-     "sell_price_eur": 20.472,
-     "gain": 0.05364385468847632,
-     "pnl_eur": 185.52,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 70%)"
-    },
-    {
-     "ticker": "ABNB",
-     "name": "Airbnb",
-     "buy_date": "2026-08-21",
-     "buy_price_eur": 160.2520058193853,
-     "buy_rsl": 1.3077730888493186,
-     "shares": 20,
-     "sell_date": "2026-10-30",
-     "sell_price_eur": 147.002,
-     "gain": -0.08267937958417237,
-     "pnl_eur": -264.99,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 65%)"
-    },
-    {
-     "ticker": "PSX",
-     "name": "Phillips 66",
-     "buy_date": "2026-10-16",
-     "buy_price_eur": 260.7454026877908,
-     "buy_rsl": 1.429892147889684,
-     "shares": 13,
-     "sell_date": "2026-11-06",
-     "sell_price_eur": 218.841,
-     "gain": -0.1607112611848026,
-     "pnl_eur": -544.76,
-     "reason": "Aktienquote auf 50% gesenkt"
-    },
-    {
-     "ticker": "TMO",
-     "name": "Thermo Fisher Scientific",
-     "buy_date": "2026-10-02",
-     "buy_price_eur": 581.6588463526003,
-     "buy_rsl": 1.245367592929613,
-     "shares": 5,
-     "sell_date": "2026-11-06",
-     "sell_price_eur": 618.76,
-     "gain": 0.06378539169843966,
-     "pnl_eur": 185.51,
-     "reason": "Aktienquote auf 50% gesenkt"
-    },
-    {
-     "ticker": "DSFIR.AS",
-     "name": "DSM Firmenich AG",
-     "buy_date": "2026-07-17",
-     "buy_price_eur": 86.26000213623047,
-     "buy_rsl": 1.2969140802079702,
-     "shares": 39,
-     "sell_date": "2026-11-06",
-     "sell_price_eur": 109.8,
-     "gain": 0.27289589998329244,
-     "pnl_eur": 918.06,
-     "reason": "Aktienquote auf 50% gesenkt"
-    }
-   ],
+   "closed_this_year": [],
    "label": "Musterdepot konservativ",
    "pending": false,
    "transactions": [
@@ -1465,74 +1134,76 @@
    ]
   },
   "spekulativ": {
-   "cash": 22739.900302283506,
-   "invested": 17611.29593976683,
-   "total": 40351.19624205034,
-   "ytd": 0.6140478496820136,
+   "cash": 14008.172445162656,
+   "invested": 10991.827554837346,
+   "total": 25000.0,
+   "ytd": 0.0,
    "positions": [
     {
      "ticker": "MRNA",
      "name": "Moderna",
-     "shares": 16,
+     "shares": 9.85627712273196,
      "buy_date": "2026-09-04",
      "buy_price_eur": 125.16863129112446,
-     "year_start_price_eur": 125.16863129112446,
-     "last_price_eur": 235.00563770201356,
+     "year_start_price_eur": 240.64018661047774,
+     "last_price_eur": 240.64018661047774,
      "buy_rsl": 2.2339868840933157,
      "fees_eur": 0.0,
-     "rsl": 1.6217508719636582,
+     "rsl": 1.5870398999225708,
      "pct": 1.0,
-     "gain_total": 0.8775122431068518,
-     "gain_ytd": 0.8775122431068518,
-     "value": 3760.090203232217,
-     "pnl_eur": 1757.3921025742256,
+     "gain_total": 0.9225279059797566,
+     "gain_ytd": 0.0,
+     "value": 2371.8163660988016,
+     "pnl_eur": 1138.1196490204197,
      "status": "Halten"
     },
     {
      "ticker": "CRL",
      "name": "Charles River Laboratories",
-     "shares": 22,
+     "shares": 13.552381043756444,
      "buy_date": "2026-10-30",
      "buy_price_eur": 321.3952081146024,
-     "year_start_price_eur": 321.3952081146024,
-     "last_price_eur": 337.51028724551304,
+     "year_start_price_eur": 338.3834574887117,
+     "last_price_eur": 338.3834574887117,
      "buy_rsl": 1.5021736018824998,
      "fees_eur": 0.0,
-     "rsl": 1.28664784787386,
-     "pct": 0.9818956336528222,
-     "gain_total": 0.050141006225470575,
-     "gain_ytd": 0.050141006225470575,
-     "value": 7425.226319401287,
-     "pnl_eur": 354.5317408800345,
+     "rsl": 1.2634866466768353,
+     "pct": 0.9776357827476039,
+     "gain_total": 0.05285781786781252,
+     "gain_ytd": 0.0,
+     "value": 4585.901554790781,
+     "pnl_eur": 230.23122878428657,
      "status": "Halten"
     },
     {
      "ticker": "VEEV",
      "name": "Veeva Systems",
-     "shares": 25,
+     "shares": 15.400433004268688,
      "buy_date": "2026-10-23",
      "buy_price_eur": 288.31319413627045,
-     "year_start_price_eur": 288.31319413627045,
-     "last_price_eur": 257.0391766853332,
+     "year_start_price_eur": 261.9478058071217,
+     "last_price_eur": 261.9478058071217,
      "buy_rsl": 1.515638894800536,
      "fees_eur": 0.0,
-     "rsl": 1.121375413941159,
-     "pct": 0.7539936102236422,
-     "gain_total": -0.10847237686998012,
-     "gain_ytd": -0.10847237686998012,
-     "value": 6425.97941713333,
-     "pnl_eur": -781.8504362734316,
+     "rsl": 1.122632526331184,
+     "pct": 0.7784877529286475,
+     "gain_total": -0.09144704045936658,
+     "gain_ytd": 0.0,
+     "value": 4034.109633947762,
+     "pnl_eur": -406.03839659458276,
      "status": "Beobachten"
     }
    ],
-   "yearly_perf": {},
-   "equity_share": 0.4364504049427398,
+   "yearly_perf": {
+    "2026": 0.6233309799192339
+   },
+   "equity_share": 0.4396731021934938,
    "realized_eur": 14021.122834869513,
-   "unrealized_eur": 1330.0734071808288,
+   "unrealized_eur": 962.3124812101235,
    "fees_eur": 0.0,
    "start_value": 25000.0,
    "start_date": "2026-01-02",
-   "since_start": 0.6140478496820136,
+   "since_start": 0.0,
    "year_reset": true,
    "history": [
     {
@@ -1846,244 +1517,15 @@
      "value": 40351.2,
      "cash": 22739.9,
      "quota": 0.5
+    },
+    {
+     "date": "2027-01-01",
+     "value": 25000.0,
+     "cash": 14008.17,
+     "quota": 0.5
     }
    ],
-   "closed_this_year": [
-    {
-     "ticker": "ECHO",
-     "name": "EchoStar",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 95.46854775172095,
-     "buy_rsl": 1.7209893505749765,
-     "shares": 43,
-     "sell_date": "2026-03-20",
-     "sell_price_eur": 94.873,
-     "gain": -0.0062360148645843605,
-     "pnl_eur": -25.6,
-     "reason": "Aktienquote auf 50% gesenkt"
-    },
-    {
-     "ticker": "MU",
-     "name": "Micron Technology",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 268.2779156267126,
-     "buy_rsl": 1.7091001721560601,
-     "shares": 15,
-     "sell_date": "2026-03-20",
-     "sell_price_eur": 365.066,
-     "gain": 0.36077594528929335,
-     "pnl_eur": 1451.82,
-     "reason": "Aktienquote auf 50% gesenkt"
-    },
-    {
-     "ticker": "000660.KS",
-     "name": "SK Hynix",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 399.3482839980642,
-     "buy_rsl": 1.6069840970648515,
-     "shares": 10,
-     "sell_date": "2026-03-20",
-     "sell_price_eur": 582.211,
-     "gain": 0.4579024047655693,
-     "pnl_eur": 1828.63,
-     "reason": "Aktienquote auf 50% gesenkt"
-    },
-    {
-     "ticker": "LITE",
-     "name": "Lumentum",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 328.5911880341759,
-     "buy_rsl": 1.9381529354918976,
-     "shares": 12,
-     "sell_date": "2026-03-27",
-     "sell_price_eur": 609.211,
-     "gain": 0.8540078745000168,
-     "pnl_eur": 3367.43,
-     "reason": "Beide Systeme auf Verkauf"
-    },
-    {
-     "ticker": "CIEN",
-     "name": "Ciena",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 209.40444431098044,
-     "buy_rsl": 1.6171539786363858,
-     "shares": 19,
-     "sell_date": "2026-03-27",
-     "sell_price_eur": 348.164,
-     "gain": 0.6626376560908036,
-     "pnl_eur": 2636.43,
-     "reason": "Beide Systeme auf Verkauf"
-    },
-    {
-     "ticker": "WDC",
-     "name": "Western Digital",
-     "buy_date": "2026-01-02",
-     "buy_price_eur": 159.56907645181508,
-     "buy_rsl": 1.5599030902908806,
-     "shares": 26,
-     "sell_date": "2026-03-27",
-     "sell_price_eur": 238.559,
-     "gain": 0.49501993474122674,
-     "pnl_eur": 2053.74,
-     "reason": "Beide Systeme auf Verkauf"
-    },
-    {
-     "ticker": "AIXA.DE",
-     "name": "Aixtron",
-     "buy_date": "2026-04-17",
-     "buy_price_eur": 44.14120864868164,
-     "buy_rsl": 1.940516165174318,
-     "shares": 137,
-     "sell_date": "2026-07-17",
-     "sell_price_eur": 39.46,
-     "gain": -0.10605077902298887,
-     "pnl_eur": -641.33,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 34%)"
-    },
-    {
-     "ticker": "COHR",
-     "name": "Coherent Corp.",
-     "buy_date": "2026-04-17",
-     "buy_price_eur": 292.81844681764636,
-     "buy_rsl": 1.6726262805897172,
-     "shares": 20,
-     "sell_date": "2026-07-17",
-     "sell_price_eur": 242.559,
-     "gain": -0.17164180590098843,
-     "pnl_eur": -1005.2,
-     "reason": "RSL 0.95 unter 1.00"
-    },
-    {
-     "ticker": "BE",
-     "name": "Bloom Energy",
-     "buy_date": "2026-04-17",
-     "buy_price_eur": 176.41077175915828,
-     "buy_rsl": 1.5713366663823969,
-     "shares": 34,
-     "sell_date": "2026-07-17",
-     "sell_price_eur": 187.826,
-     "gain": 0.06470599900070817,
-     "pnl_eur": 388.1,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 52%)"
-    },
-    {
-     "ticker": "SNDK",
-     "name": "Sandisk",
-     "buy_date": "2026-04-17",
-     "buy_price_eur": 781.6441570414125,
-     "buy_rsl": 2.0595759567815044,
-     "shares": 7,
-     "sell_date": "2026-07-31",
-     "sell_price_eur": 1054.217,
-     "gain": 0.34871762041063104,
-     "pnl_eur": 1908.01,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 45%)"
-    },
-    {
-     "ticker": "DDOG",
-     "name": "Datadog",
-     "buy_date": "2026-07-17",
-     "buy_price_eur": 226.03556573653222,
-     "buy_rsl": 1.5615924145940323,
-     "shares": 10,
-     "sell_date": "2026-09-04",
-     "sell_price_eur": 183.113,
-     "gain": -0.18989120966902007,
-     "pnl_eur": -429.22,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 60%)"
-    },
-    {
-     "ticker": "STX",
-     "name": "Seagate Technology",
-     "buy_date": "2026-04-17",
-     "buy_price_eur": 464.544184034347,
-     "buy_rsl": 1.5860134756040702,
-     "shares": 13,
-     "sell_date": "2026-10-09",
-     "sell_price_eur": 698.749,
-     "gain": 0.5041608704225018,
-     "pnl_eur": 3044.67,
-     "reason": "RSL 0.98 unter 1.00"
-    },
-    {
-     "ticker": "ATS.VI",
-     "name": "AT&S",
-     "buy_date": "2026-04-17",
-     "buy_price_eur": 84.69999694824219,
-     "buy_rsl": 2.046717619758352,
-     "shares": 71,
-     "sell_date": "2026-10-23",
-     "sell_price_eur": 139.0,
-     "gain": 0.6410862456693951,
-     "pnl_eur": 3855.3,
-     "reason": "RSL 0.88 unter 1.00"
-    },
-    {
-     "ticker": "0992.HK",
-     "name": "Lenovo",
-     "buy_date": "2026-07-31",
-     "buy_price_eur": 2.6048375395109065,
-     "buy_rsl": 1.564990537880528,
-     "shares": 2779,
-     "sell_date": "2026-10-23",
-     "sell_price_eur": 2.575,
-     "gain": -0.011560026423089065,
-     "pnl_eur": -83.68,
-     "reason": "RSL 0.93 unter 1.00"
-    },
-    {
-     "ticker": "DELL",
-     "name": "Dell Technologies",
-     "buy_date": "2026-07-17",
-     "buy_price_eur": 345.73867045758976,
-     "buy_rsl": 1.6678615317026506,
-     "shares": 22,
-     "sell_date": "2026-10-30",
-     "sell_price_eur": 379.422,
-     "gain": 0.09742360673521366,
-     "pnl_eur": 741.03,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 41%)"
-    },
-    {
-     "ticker": "PANW",
-     "name": "Palo Alto Networks",
-     "buy_date": "2026-07-17",
-     "buy_price_eur": 313.40382039390545,
-     "buy_rsl": 1.6857415229074324,
-     "shares": 24,
-     "sell_date": "2026-11-06",
-     "sell_price_eur": 279.509,
-     "gain": -0.10815054561239268,
-     "pnl_eur": -813.48,
-     "reason": "RSL 0.97 unter 1.00"
-    },
-    {
-     "ticker": "P",
-     "name": "Everpure",
-     "buy_date": "2026-10-09",
-     "buy_price_eur": 137.86687778602123,
-     "buy_rsl": 1.7938751169942944,
-     "shares": 66,
-     "sell_date": "2026-11-06",
-     "sell_price_eur": 86.167,
-     "gain": -0.37500206792491064,
-     "pnl_eur": -3412.22,
-     "reason": "aus der Spitzengruppe gefallen (Rang-Perzentil 47%)"
-    },
-    {
-     "ticker": "6098.T",
-     "name": "Recruit",
-     "buy_date": "2026-10-23",
-     "buy_price_eur": 108.54399555089209,
-     "buy_rsl": 1.5013275030913908,
-     "shares": 68,
-     "sell_date": "2026-11-06",
-     "sell_price_eur": 96.142,
-     "gain": -0.11425384243138492,
-     "pnl_eur": -843.31,
-     "reason": "Aktienquote auf 50% gesenkt"
-    }
-   ],
+   "closed_this_year": [],
    "label": "Musterdepot spekulativ",
    "pending": false,
    "transactions": [
@@ -2559,9 +2001,9 @@
   },
   "mein_depot": {
    "cash": 19495.96435246064,
-   "invested": 6173.760460234393,
-   "total": 25669.724812695033,
-   "ytd": -0.03214632730566047,
+   "invested": 6163.163024311851,
+   "total": 25659.127376772492,
+   "ytd": 0.0,
    "positions": [
     {
      "ticker": "A",
@@ -2569,16 +2011,16 @@
      "shares": 29,
      "buy_date": "2026-09-25",
      "buy_price_eur": 151.9065957341115,
-     "year_start_price_eur": 151.9065957341115,
-     "last_price_eur": 173.6358776865577,
+     "year_start_price_eur": 172.07458704523623,
+     "last_price_eur": 172.07458704523623,
      "buy_rsl": 1.316229585361321,
      "fees_eur": 0.0,
-     "rsl": 1.21706093073451,
-     "pct": 0.9510117145899893,
-     "gain_total": 0.1430437029243936,
-     "gain_ytd": 0.1430437029243936,
-     "value": 5035.440452910174,
-     "pnl_eur": 630.1491766209398,
+     "rsl": 1.1898168981054729,
+     "pct": 0.9265175718849841,
+     "gain_total": 0.13276573814099302,
+     "gain_ytd": 0.0,
+     "value": 4990.163024311851,
+     "pnl_eur": 584.871748022617,
      "status": "Halten"
     },
     {
@@ -2587,28 +2029,30 @@
      "shares": 6.0,
      "buy_date": "2026-07-02",
      "buy_price_eur": 142.46,
-     "year_start_price_eur": 185.9199981689453,
-     "last_price_eur": 189.72000122070312,
+     "year_start_price_eur": 195.5,
+     "last_price_eur": 195.5,
      "buy_rsl": null,
      "fees_eur": 0.0,
      "initial": true,
-     "rsl": 1.0512852772931498,
-     "pct": 0.46112886048988283,
-     "gain_total": 0.3317422520054971,
-     "gain_ytd": 0.02043891506660178,
-     "value": 1138.3200073242188,
-     "pnl_eur": 283.5600073242187,
+     "rsl": 1.0700580478996575,
+     "pct": 0.6017039403620873,
+     "gain_total": 0.37231503579952263,
+     "gain_ytd": 0.0,
+     "value": 1173.0,
+     "pnl_eur": 318.23999999999995,
      "status": "Beobachten"
     }
    ],
-   "yearly_perf": {},
-   "equity_share": 0.2405074657123376,
+   "yearly_perf": {
+    "2026": -0.03254589400743124
+   },
+   "equity_share": 0.2401937888928738,
    "realized_eur": -1519.4443712501236,
-   "unrealized_eur": 913.7091839451584,
+   "unrealized_eur": 903.1117480226169,
    "fees_eur": 0.0,
    "start_value": 26522.31999206543,
    "start_date": "2026-09-25",
-   "since_start": -0.03214632730566047,
+   "since_start": -0.03254589400743124,
    "year_reset": false,
    "history": [
     {
@@ -2692,6 +2136,12 @@
     {
      "date": "2026-12-25",
      "value": 25669.72,
+     "cash": 19495.96,
+     "quota": 0.5
+    },
+    {
+     "date": "2027-01-01",
+     "value": 25659.13,
      "cash": 19495.96,
      "quota": 0.5
     }
@@ -2898,201 +2348,201 @@
   {
    "ticker": "MRNA",
    "name": "Moderna",
-   "rsl": 1.6217508719636582,
+   "rsl": 1.5870398999225708,
    "pct": 1.0,
-   "price_eur": 235.00563770201356,
-   "tags": "large"
-  },
-  {
-   "ticker": "APP",
-   "name": "AppLovin",
-   "rsl": 1.4440803584295985,
-   "pct": 0.9989350372736954,
-   "price_eur": 473.6928923724124,
+   "price_eur": 240.64018661047774,
    "tags": "large"
   },
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks",
-   "rsl": 1.4202623599082775,
+   "rsl": 1.4334624143051156,
+   "pct": 0.9989350372736954,
+   "price_eur": 485.19651504752835,
+   "tags": "large"
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "rsl": 1.4116796563869098,
    "pct": 0.9978700745473909,
-   "price_eur": 469.2899497293829,
-   "tags": "large"
-  },
-  {
-   "ticker": "CHTR",
-   "name": "Charter Communications",
-   "rsl": 1.4080874917300077,
-   "pct": 0.9968051118210862,
-   "price_eur": 172.81148915046955,
-   "tags": "large"
-  },
-  {
-   "ticker": "P",
-   "name": "Everpure",
-   "rsl": 1.4080567465818215,
-   "pct": 0.9957401490947817,
-   "price_eur": 131.79838819101158,
-   "tags": "large"
-  },
-  {
-   "ticker": "MRO.L",
-   "name": "Melrose Industries",
-   "rsl": 1.3924347429949713,
-   "pct": 0.9946751863684771,
-   "price_eur": 8.25508351742752,
-   "tags": "large"
-  },
-  {
-   "ticker": "BIIB",
-   "name": "Biogen",
-   "rsl": 1.3546235759221228,
-   "pct": 0.9936102236421726,
-   "price_eur": 285.19000394772036,
-   "tags": "large"
-  },
-  {
-   "ticker": "IMB.L",
-   "name": "Imperial Brands",
-   "rsl": 1.346505814290813,
-   "pct": 0.9925452609158679,
-   "price_eur": 45.81511619295881,
-   "tags": "large"
-  },
-  {
-   "ticker": "REGN",
-   "name": "Regeneron Pharmaceuticals",
-   "rsl": 1.3343539995127893,
-   "pct": 0.9914802981895634,
-   "price_eur": 983.180931673169,
+   "price_eur": 465.44592702451297,
    "tags": "large"
   },
   {
    "ticker": "FTNT",
    "name": "Fortinet",
-   "rsl": 1.322744834617232,
-   "pct": 0.9904153354632588,
-   "price_eur": 189.3647426694965,
+   "rsl": 1.3839212889957138,
+   "pct": 0.9968051118210862,
+   "price_eur": 201.6296982079936,
    "tags": "large"
   },
   {
-   "ticker": "ANET",
-   "name": "Arista Networks",
-   "rsl": 1.309772829305824,
-   "pct": 0.9893503727369543,
-   "price_eur": 219.71705554783134,
+   "ticker": "MRO.L",
+   "name": "Melrose Industries",
+   "rsl": 1.3725307505671736,
+   "pct": 0.9957401490947817,
+   "price_eur": 8.281896187117225,
    "tags": "large"
   },
   {
-   "ticker": "DIS",
-   "name": "Walt Disney Company (The)",
-   "rsl": 1.3076633794510055,
-   "pct": 0.9882854100106496,
-   "price_eur": 127.65773409786215,
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "rsl": 1.3457059666224194,
+   "pct": 0.9946751863684771,
+   "price_eur": 167.64886614403704,
    "tags": "large"
   },
   {
-   "ticker": "CDW",
-   "name": "CDW Corporation",
-   "rsl": 1.3050560393126724,
-   "pct": 0.987220447284345,
-   "price_eur": 176.17459756425097,
+   "ticker": "P",
+   "name": "Everpure",
+   "rsl": 1.3356088423228765,
+   "pct": 0.9936102236421726,
+   "price_eur": 128.35527985553347,
    "tags": "large"
   },
   {
-   "ticker": "PLTR",
-   "name": "Palantir Technologies",
-   "rsl": 1.3021190921512222,
-   "pct": 0.9861554845580405,
-   "price_eur": 195.00428241109114,
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "rsl": 1.334313826438898,
+   "pct": 0.9925452609158679,
+   "price_eur": 285.63342708778964,
    "tags": "large"
   },
   {
-   "ticker": "IDXX",
-   "name": "Idexx Laboratories",
-   "rsl": 1.2980702638509218,
-   "pct": 0.9850905218317358,
-   "price_eur": 685.8687339990295,
-   "tags": "large"
-  },
-  {
-   "ticker": "WKL.AS",
-   "name": "Wolters Kluwer",
-   "rsl": 1.2923199252687183,
-   "pct": 0.9840255591054313,
-   "price_eur": 97.87999725341797,
+   "ticker": "IMB.L",
+   "name": "Imperial Brands",
+   "rsl": 1.324431865810398,
+   "pct": 0.9914802981895634,
+   "price_eur": 45.724217009916366,
    "tags": "large"
   },
   {
    "ticker": "6701.T",
    "name": "NEC",
-   "rsl": 1.291720233028781,
-   "pct": 0.9829605963791267,
-   "price_eur": 34.461592403131405,
+   "rsl": 1.3154443760207561,
+   "pct": 0.9904153354632588,
+   "price_eur": 35.83901880711458,
    "tags": "large"
   },
   {
-   "ticker": "CRL",
-   "name": "Charles River Laboratories",
-   "rsl": 1.28664784787386,
-   "pct": 0.9818956336528222,
-   "price_eur": 337.51028724551304,
+   "ticker": "PLTR",
+   "name": "Palantir Technologies",
+   "rsl": 1.2948444846720895,
+   "pct": 0.9893503727369543,
+   "price_eur": 198.67606903534752,
    "tags": "large"
   },
   {
-   "ticker": "GXI.DE",
-   "name": "Gerresheimer",
-   "rsl": 1.2751498319638488,
-   "pct": 0.9808306709265175,
-   "price_eur": 37.81999969482422,
-   "tags": "mid"
-  },
-  {
-   "ticker": "PTC",
-   "name": "PTC Inc.",
-   "rsl": 1.273412341437422,
-   "pct": 0.979765708200213,
-   "price_eur": 184.4933857536991,
+   "ticker": "GEN",
+   "name": "Gen Digital",
+   "rsl": 1.292224727940936,
+   "pct": 0.9882854100106496,
+   "price_eur": 32.640854362090785,
    "tags": "large"
   },
   {
-   "ticker": "ARGX.BR",
-   "name": "Argenx",
-   "rsl": 1.2727024635636663,
-   "pct": 0.9787007454739084,
-   "price_eur": 1088.5,
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "rsl": 1.2881911772544925,
+   "pct": 0.987220447284345,
+   "price_eur": 968.8737673846309,
    "tags": "large"
   },
   {
-   "ticker": "CSCO",
-   "name": "Cisco",
-   "rsl": 1.26817324032105,
-   "pct": 0.9776357827476039,
-   "price_eur": 124.8098542247029,
+   "ticker": "CDW",
+   "name": "CDW Corporation",
+   "rsl": 1.285694729597429,
+   "pct": 0.9861554845580405,
+   "price_eur": 176.42481421689982,
    "tags": "large"
   },
   {
    "ticker": "CBOE",
    "name": "Cboe Global Markets",
-   "rsl": 1.2626547936161816,
+   "rsl": 1.2850983872295583,
+   "pct": 0.9850905218317358,
+   "price_eur": 363.18257888237775,
+   "tags": "large"
+  },
+  {
+   "ticker": "GXI.DE",
+   "name": "Gerresheimer",
+   "rsl": 1.2793282549760177,
+   "pct": 0.9840255591054313,
+   "price_eur": 38.540000915527344,
+   "tags": "mid"
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco",
+   "rsl": 1.2746746719165758,
+   "pct": 0.9829605963791267,
+   "price_eur": 126.74163198449232,
+   "tags": "large"
+  },
+  {
+   "ticker": "IDXX",
+   "name": "Idexx Laboratories",
+   "rsl": 1.2716825524837065,
+   "pct": 0.9818956336528222,
+   "price_eur": 681.1454648967499,
+   "tags": "large"
+  },
+  {
+   "ticker": "DIS",
+   "name": "Walt Disney Company (The)",
+   "rsl": 1.2675430653763031,
+   "pct": 0.9808306709265175,
+   "price_eur": 125.61868615595442,
+   "tags": "large"
+  },
+  {
+   "ticker": "ARGX.BR",
+   "name": "Argenx",
+   "rsl": 1.26605939086047,
+   "pct": 0.979765708200213,
+   "price_eur": 1097.5,
+   "tags": "large"
+  },
+  {
+   "ticker": "WKL.AS",
+   "name": "Wolters Kluwer",
+   "rsl": 1.2655121474838684,
+   "pct": 0.9787007454739084,
+   "price_eur": 97.80000305175781,
+   "tags": "large"
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "rsl": 1.2634866466768353,
+   "pct": 0.9776357827476039,
+   "price_eur": 338.3834574887117,
+   "tags": "large"
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "rsl": 1.2613800417860532,
    "pct": 0.9765708200212992,
-   "price_eur": 349.7729952476594,
+   "price_eur": 215.17108176548757,
    "tags": "large"
   },
   {
    "ticker": "4901.T",
    "name": "Fujifilm",
-   "rsl": 1.262453358034116,
+   "rsl": 1.2586306876444369,
    "pct": 0.9755058572949947,
-   "price_eur": 24.785013524685333,
+   "price_eur": 25.014455527521406,
    "tags": "large"
   },
   {
-   "ticker": "TKO",
-   "name": "TKO Group Holdings",
-   "rsl": 1.2586961754620571,
+   "ticker": "PTC",
+   "name": "PTC Inc.",
+   "rsl": 1.2569767628655049,
    "pct": 0.9744408945686901,
-   "price_eur": 212.70043302081012,
+   "price_eur": 186.0311645167412,
    "tags": "large"
   }
  ],
@@ -3100,443 +2550,125 @@
   {
    "ticker": "MRNA",
    "name": "Moderna",
-   "rsl": 1.6217508719636582,
+   "rsl": 1.5870398999225708,
    "pct": 1.0,
-   "price_eur": 235.00563770201356,
-   "tags": "large"
-  },
-  {
-   "ticker": "APP",
-   "name": "AppLovin",
-   "rsl": 1.4440803584295985,
-   "pct": 0.9989350372736954,
-   "price_eur": 473.6928923724124,
+   "price_eur": 240.64018661047774,
    "tags": "large"
   },
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks",
-   "rsl": 1.4202623599082775,
+   "rsl": 1.4334624143051156,
+   "pct": 0.9989350372736954,
+   "price_eur": 485.19651504752835,
+   "tags": "large"
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "rsl": 1.4116796563869098,
    "pct": 0.9978700745473909,
-   "price_eur": 469.2899497293829,
-   "tags": "large"
-  },
-  {
-   "ticker": "CHTR",
-   "name": "Charter Communications",
-   "rsl": 1.4080874917300077,
-   "pct": 0.9968051118210862,
-   "price_eur": 172.81148915046955,
-   "tags": "large"
-  },
-  {
-   "ticker": "P",
-   "name": "Everpure",
-   "rsl": 1.4080567465818215,
-   "pct": 0.9957401490947817,
-   "price_eur": 131.79838819101158,
-   "tags": "large"
-  },
-  {
-   "ticker": "MRO.L",
-   "name": "Melrose Industries",
-   "rsl": 1.3924347429949713,
-   "pct": 0.9946751863684771,
-   "price_eur": 8.25508351742752,
-   "tags": "large"
-  },
-  {
-   "ticker": "BIIB",
-   "name": "Biogen",
-   "rsl": 1.3546235759221228,
-   "pct": 0.9936102236421726,
-   "price_eur": 285.19000394772036,
-   "tags": "large"
-  },
-  {
-   "ticker": "IMB.L",
-   "name": "Imperial Brands",
-   "rsl": 1.346505814290813,
-   "pct": 0.9925452609158679,
-   "price_eur": 45.81511619295881,
-   "tags": "large"
-  },
-  {
-   "ticker": "REGN",
-   "name": "Regeneron Pharmaceuticals",
-   "rsl": 1.3343539995127893,
-   "pct": 0.9914802981895634,
-   "price_eur": 983.180931673169,
+   "price_eur": 465.44592702451297,
    "tags": "large"
   },
   {
    "ticker": "FTNT",
    "name": "Fortinet",
-   "rsl": 1.322744834617232,
+   "rsl": 1.3839212889957138,
+   "pct": 0.9968051118210862,
+   "price_eur": 201.6296982079936,
+   "tags": "large"
+  },
+  {
+   "ticker": "MRO.L",
+   "name": "Melrose Industries",
+   "rsl": 1.3725307505671736,
+   "pct": 0.9957401490947817,
+   "price_eur": 8.281896187117225,
+   "tags": "large"
+  },
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "rsl": 1.3457059666224194,
+   "pct": 0.9946751863684771,
+   "price_eur": 167.64886614403704,
+   "tags": "large"
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure",
+   "rsl": 1.3356088423228765,
+   "pct": 0.9936102236421726,
+   "price_eur": 128.35527985553347,
+   "tags": "large"
+  },
+  {
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "rsl": 1.334313826438898,
+   "pct": 0.9925452609158679,
+   "price_eur": 285.63342708778964,
+   "tags": "large"
+  },
+  {
+   "ticker": "IMB.L",
+   "name": "Imperial Brands",
+   "rsl": 1.324431865810398,
+   "pct": 0.9914802981895634,
+   "price_eur": 45.724217009916366,
+   "tags": "large"
+  },
+  {
+   "ticker": "6701.T",
+   "name": "NEC",
+   "rsl": 1.3154443760207561,
    "pct": 0.9904153354632588,
-   "price_eur": 189.3647426694965,
-   "tags": "large"
-  },
-  {
-   "ticker": "ANET",
-   "name": "Arista Networks",
-   "rsl": 1.309772829305824,
-   "pct": 0.9893503727369543,
-   "price_eur": 219.71705554783134,
-   "tags": "large"
-  },
-  {
-   "ticker": "DIS",
-   "name": "Walt Disney Company (The)",
-   "rsl": 1.3076633794510055,
-   "pct": 0.9882854100106496,
-   "price_eur": 127.65773409786215,
-   "tags": "large"
-  },
-  {
-   "ticker": "CDW",
-   "name": "CDW Corporation",
-   "rsl": 1.3050560393126724,
-   "pct": 0.987220447284345,
-   "price_eur": 176.17459756425097,
+   "price_eur": 35.83901880711458,
    "tags": "large"
   },
   {
    "ticker": "PLTR",
    "name": "Palantir Technologies",
-   "rsl": 1.3021190921512222,
-   "pct": 0.9861554845580405,
-   "price_eur": 195.00428241109114,
+   "rsl": 1.2948444846720895,
+   "pct": 0.9893503727369543,
+   "price_eur": 198.67606903534752,
    "tags": "large"
   },
   {
-   "ticker": "IDXX",
-   "name": "Idexx Laboratories",
-   "rsl": 1.2980702638509218,
+   "ticker": "GEN",
+   "name": "Gen Digital",
+   "rsl": 1.292224727940936,
+   "pct": 0.9882854100106496,
+   "price_eur": 32.640854362090785,
+   "tags": "large"
+  },
+  {
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "rsl": 1.2881911772544925,
+   "pct": 0.987220447284345,
+   "price_eur": 968.8737673846309,
+   "tags": "large"
+  },
+  {
+   "ticker": "CDW",
+   "name": "CDW Corporation",
+   "rsl": 1.285694729597429,
+   "pct": 0.9861554845580405,
+   "price_eur": 176.42481421689982,
+   "tags": "large"
+  },
+  {
+   "ticker": "CBOE",
+   "name": "Cboe Global Markets",
+   "rsl": 1.2850983872295583,
    "pct": 0.9850905218317358,
-   "price_eur": 685.8687339990295,
+   "price_eur": 363.18257888237775,
    "tags": "large"
   }
  ],
  "signal_history": [
-  {
-   "date": "2016-01-01",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-01-08",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-01-15",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-01-22",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-01-29",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-02-05",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-02-12",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-02-19",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-02-26",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-03-04",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-03-11",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-03-18",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-03-25",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-04-01",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-04-08",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-04-15",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-04-22",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-04-29",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-05-06",
-   "s1": 1.0,
-   "s2": -1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-05-13",
-   "s1": 1.0,
-   "s2": -1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-05-20",
-   "s1": 1.0,
-   "s2": -1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-05-27",
-   "s1": 1.0,
-   "s2": -1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-06-03",
-   "s1": 1.0,
-   "s2": -1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-06-10",
-   "s1": 1.0,
-   "s2": -1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-06-17",
-   "s1": 1.0,
-   "s2": -1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-06-24",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-07-01",
-   "s1": -1.0,
-   "s2": 1.0,
-   "q": 0.5
-  },
-  {
-   "date": "2016-07-08",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-07-15",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-07-22",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-07-29",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-08-05",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-08-12",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-08-19",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-08-26",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-09-02",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-09-09",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-09-16",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-09-23",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-09-30",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-10-07",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-10-14",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-10-21",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-10-28",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-11-04",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-11-11",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-11-18",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-11-25",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-12-02",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-12-09",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-12-16",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-12-23",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
-  {
-   "date": "2016-12-30",
-   "s1": 1.0,
-   "s2": 1.0,
-   "q": 1.0
-  },
   {
    "date": "2017-01-06",
    "s1": 1.0,
@@ -6659,6 +5791,12 @@
   },
   {
    "date": "2026-12-25",
+   "s1": -1.0,
+   "s2": 1.0,
+   "q": 0.5
+  },
+  {
+   "date": "2027-01-01",
    "s1": -1.0,
    "s2": 1.0,
    "q": 0.5

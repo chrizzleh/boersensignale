@@ -1,32 +1,32 @@
-2026-12-26 11:28:00,616 INFO Lade 28 Markt- und 15 Devisenreihen …
-2026-12-26 11:28:04,455 INFO Lade 971 Aktien ab 2022-10-15 …
-2026-12-26 11:28:14,367 ERROR $AOX.DE: possibly delisted; no timezone found
-2026-12-26 11:28:18,956 ERROR 
+2027-01-02 11:58:40,325 INFO Lade 28 Markt- und 15 Devisenreihen …
+2027-01-02 11:58:43,708 INFO Lade 971 Aktien ab 2022-10-22 …
+2027-01-02 11:58:50,045 ERROR $AOX.DE: possibly delisted; no timezone found
+2027-01-02 11:58:55,005 ERROR 
 1 Failed download:
-2026-12-26 11:28:18,957 ERROR ['AOX.DE']: possibly delisted; no timezone found
-2026-12-26 11:28:26,148 ERROR $ECV.DE: possibly delisted; no timezone found
-2026-12-26 11:28:26,748 ERROR 
+2027-01-02 11:58:55,005 ERROR ['AOX.DE']: possibly delisted; no timezone found
+2027-01-02 11:58:57,342 ERROR $ECV.DE: possibly delisted; no timezone found
+2027-01-02 11:59:01,182 ERROR 
 1 Failed download:
-2026-12-26 11:28:26,749 ERROR ['ECV.DE']: possibly delisted; no timezone found
-2026-12-26 11:28:43,821 ERROR $ROG.SW: possibly delisted; no timezone found
-2026-12-26 11:28:49,639 ERROR $RENK.DE: possibly delisted; no timezone found
-2026-12-26 11:28:50,457 ERROR 
+2027-01-02 11:59:01,182 ERROR ['ECV.DE']: possibly delisted; no timezone found
+2027-01-02 11:59:18,286 ERROR $ROG.SW: possibly delisted; no timezone found
+2027-01-02 11:59:19,190 ERROR $RENK.DE: possibly delisted; no timezone found
+2027-01-02 11:59:20,284 ERROR 
 2 Failed downloads:
-2026-12-26 11:28:50,458 ERROR ['ROG.SW', 'RENK.DE']: possibly delisted; no timezone found
-2026-12-26 11:28:55,906 INFO Aktien mit Daten: 967, ohne Daten: 4 (['AOX.DE', 'ECV.DE', 'RENK.DE', 'ROG.SW'] …)
-2026-12-26 11:29:52,109 WARNING fred('DGS10', '2003-01-01') fehlgeschlagen: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)
-2026-12-26 11:29:58,688 INFO Makro us10 aus Yahoo ersetzt
-2026-12-26 11:29:58,688 INFO Makro us1 aus Yahoo ersetzt
-2026-12-26 11:29:58,688 INFO Makro brent aus Yahoo ersetzt
-2026-12-26 11:29:58,688 INFO Makro eurusd aus Yahoo ersetzt
-2026-12-26 11:29:58,688 INFO Makro us10    6028 Werte bis 2026-12-24
-2026-12-26 11:29:58,688 INFO Makro us1     6028 Werte bis 2026-12-24
-2026-12-26 11:29:58,688 INFO Makro eu10    5702 Werte bis 2026-12-23
-2026-12-26 11:29:58,688 INFO Makro eu1     5702 Werte bis 2026-12-23
-2026-12-26 11:29:58,688 INFO Makro brent   4832 Werte bis 2026-12-24
-2026-12-26 11:29:58,689 INFO Makro eurusd  5985 Werte bis 2026-12-24
-2026-12-26 11:30:01,273 WARNING Using fontTools instead of HarfBuzz-Subset for font "Liberation Sans". This will be unsupported in future versions of WeasyPrint. Please install HarfBuzz-Subset >= 4.1.0 with your package manager.
-2026-12-26 11:30:01,369 WARNING Using fontTools instead of HarfBuzz-Subset for font "Liberation Sans". This will be unsupported in future versions of WeasyPrint. Please install HarfBuzz-Subset >= 4.1.0 with your package manager.
-2026-12-26 11:30:01,533 WARNING Using fontTools instead of HarfBuzz-Subset for font "DejaVu Sans". This will be unsupported in future versions of WeasyPrint. Please install HarfBuzz-Subset >= 4.1.0 with your package manager.
-2026-12-26 11:30:01,670 INFO Report geschrieben: 2026-12-25 (PDF: True)
-2026-12-26 11:30:01,671 INFO Kein E-Mail-Versand (MAIL_USER/MAIL_PASSWORD/MAIL_TO nicht gesetzt)
+2027-01-02 11:59:20,284 ERROR ['ROG.SW', 'RENK.DE']: possibly delisted; no timezone found
+2027-01-02 11:59:24,984 INFO Aktien mit Daten: 967, ohne Daten: 4 (['AOX.DE', 'ECV.DE', 'RENK.DE', 'ROG.SW'] …)
+2027-01-02 12:00:21,244 WARNING fred('DGS10', '2003-01-01') fehlgeschlagen: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=25)
+2027-01-02 12:00:30,547 INFO Makro us10 aus Yahoo ersetzt
+2027-01-02 12:00:30,547 INFO Makro us1 aus Yahoo ersetzt
+2027-01-02 12:00:30,547 INFO Makro brent aus Yahoo ersetzt
+2027-01-02 12:00:30,547 INFO Makro eurusd aus Yahoo ersetzt
+2027-01-02 12:00:30,548 INFO Makro us10    6032 Werte bis 2026-12-31
+2027-01-02 12:00:30,548 INFO Makro us1     6032 Werte bis 2026-12-31
+2027-01-02 12:00:30,548 INFO Makro eu10    5705 Werte bis 2026-12-29
+2027-01-02 12:00:30,548 INFO Makro eu1     5705 Werte bis 2026-12-29
+2027-01-02 12:00:30,548 INFO Makro brent   4836 Werte bis 2026-12-31
+2027-01-02 12:00:30,548 INFO Makro eurusd  5989 Werte bis 2026-12-31
+2027-01-02 12:00:32,286 WARNING Using fontTools instead of HarfBuzz-Subset for font "Liberation Sans". This will be unsupported in future versions of WeasyPrint. Please install HarfBuzz-Subset >= 4.1.0 with your package manager.
+2027-01-02 12:00:32,417 WARNING Using fontTools instead of HarfBuzz-Subset for font "Liberation Sans". This will be unsupported in future versions of WeasyPrint. Please install HarfBuzz-Subset >= 4.1.0 with your package manager.
+2027-01-02 12:00:32,481 WARNING Using fontTools instead of HarfBuzz-Subset for font "DejaVu Sans". This will be unsupported in future versions of WeasyPrint. Please install HarfBuzz-Subset >= 4.1.0 with your package manager.
+2027-01-02 12:00:32,617 INFO Report geschrieben: 2027-01-01 (PDF: True)
+2027-01-02 12:00:32,618 INFO Kein E-Mail-Versand (MAIL_USER/MAIL_PASSWORD/MAIL_TO nicht gesetzt)

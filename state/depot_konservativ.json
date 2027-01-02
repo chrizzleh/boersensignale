@@ -1,44 +1,46 @@
 {
  "name": "konservativ",
- "cash": 10301.206649348715,
+ "cash": 12642.600158184234,
  "positions": [
   {
    "ticker": "WKL.AS",
    "name": "Wolters Kluwer",
-   "shares": 35,
+   "shares": 42.955259572860264,
    "buy_date": "2026-10-23",
    "buy_price_eur": 88.18000030517578,
-   "year_start_price_eur": 88.18000030517578,
-   "last_price_eur": 97.87999725341797,
+   "year_start_price_eur": 97.80000305175781,
+   "last_price_eur": 97.80000305175781,
    "buy_rsl": 1.3446313043328875,
    "fees_eur": 0.0
   },
   {
    "ticker": "ROP",
    "name": "Roper Technologies",
-   "shares": 8,
+   "shares": 9.818345045225204,
    "buy_date": "2026-10-30",
    "buy_price_eur": 417.2477241587806,
-   "year_start_price_eur": 417.2477241587806,
-   "last_price_eur": 423.5553689834257,
+   "year_start_price_eur": 426.8695095681629,
+   "last_price_eur": 426.8695095681629,
    "buy_rsl": 1.293739089412813,
    "fees_eur": 0.0
   },
   {
    "ticker": "ALLE",
    "name": "Allegion",
-   "shares": 19,
+   "shares": 23.31856948240986,
    "buy_date": "2026-10-30",
    "buy_price_eur": 166.72024366321185,
-   "year_start_price_eur": 166.72024366321185,
-   "last_price_eur": 171.2095549350134,
+   "year_start_price_eur": 170.04573086122747,
+   "last_price_eur": 170.04573086122747,
    "buy_rsl": 1.2909144441442528,
    "fees_eur": 0.0
   }
  ],
- "year": 2026,
+ "year": 2027,
  "year_start_value": 25000.0,
- "yearly_perf": {},
+ "yearly_perf": {
+  "2026": -0.1851987312372455
+ },
  "history": [
   {
    "date": "2026-01-02",
@@ -350,6 +352,12 @@
    "date": "2026-12-25",
    "value": 20368.43,
    "cash": 10301.21,
+   "quota": 0.5
+  },
+  {
+   "date": "2027-01-01",
+   "value": 25000.0,
+   "cash": 12642.6,
    "quota": 0.5
   }
  ],
